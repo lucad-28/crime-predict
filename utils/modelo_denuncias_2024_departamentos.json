@@ -1,0 +1,31 @@
+{
+  "dptos_con_outliers": [
+    "ANCASH",
+    "APURIMAC",
+    "AREQUIPA",
+    "AYACUCHO",
+    "CAJAMARCA",
+    "CALLAO",
+    "CUSCO",
+    "HUANUCO",
+    "ICA",
+    "JUNIN",
+    "LA LIBERTAD",
+    "LAMBAYEQUE",
+    "LIMA",
+    "LORETO",
+    "MADRE DE DIOS",
+    "PIURA",
+    "PUNO",
+    "SAN MARTIN",
+    "TACNA",
+    "UCAYALI"
+  ],
+  "dptos_sin_outliers": [
+    "AMAZONAS",
+    "HUANCAVELICA",
+    "MOQUEGUA",
+    "PASCO",
+    "TUMBES"
+  ]
+}
